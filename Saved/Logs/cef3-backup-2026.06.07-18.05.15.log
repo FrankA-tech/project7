@@ -1,0 +1,77 @@
+[20288:30256:0607/140322.171:WARNING:chrome_main_delegate.cc(745)] This is Chrome version 128.0.6613.138 (not a warning)
+[20288:30256:0607/140322.259:WARNING:account_consistency_mode_manager.cc(77)] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[27676:28788:0607/140327.383:WARNING:frame_impl.cc(430)] virtual CefFrameImpl::SendProcessMessage sent to detached frame 5-792EBE7FB8EEB1E11571AD67993A00CE will be ignored
+[20288:36968:0607/140330.182:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[20288:30256:0607/140331.498:ERROR:device_event_log_impl.cc(196)] [14:03:31.483] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140332.660:ERROR:device_event_log_impl.cc(196)] [14:03:32.647] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:36968:0607/140333.717:ERROR:cast_crl.cc(443)] CRL - Verification failed.
+[20288:30256:0607/140334.453:ERROR:device_event_log_impl.cc(196)] [14:03:34.424] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140335.985:ERROR:device_event_log_impl.cc(196)] [14:03:35.948] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140336.552:ERROR:device_event_log_impl.cc(196)] [14:03:36.503] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140337.064:ERROR:device_event_log_impl.cc(196)] [14:03:37.032] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140337.979:ERROR:device_event_log_impl.cc(196)] [14:03:37.946] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140346.162:ERROR:device_event_log_impl.cc(196)] [14:03:45.944] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140347.162:ERROR:usb_descriptors.cc(166)] Device descriptor parsing error.
+[20288:30256:0607/140347.162:ERROR:device_event_log_impl.cc(196)] [14:03:47.161] USB: usb_device_win.cc:95 Failed to read descriptors from \\?\usb#vid_345f&pid_2131#10890212#{a5dcbf10-6530-11d2-901f-00c04fb951ed}.
+[20288:30256:0607/140347.525:ERROR:device_event_log_impl.cc(196)] [14:03:47.524] USB: usb_service_win.cc:705 Got duplicate add event for path: \\?\usb#vid_345f&pid_2131#10890212#{a5dcbf10-6530-11d2-901f-00c04fb951ed}
+[20288:30256:0607/140347.857:ERROR:device_event_log_impl.cc(196)] [14:03:47.688] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140347.857:ERROR:usb_descriptors.cc(146)] Failed to read length for configuration 0.
+[20288:30256:0607/140347.857:ERROR:usb_descriptors.cc(105)] Failed to read all configuration descriptors. Expected 1, got 0.
+[20288:30256:0607/140347.857:ERROR:device_event_log_impl.cc(196)] [14:03:47.857] USB: usb_device_win.cc:95 Failed to read descriptors from \\?\usb#vid_345f&pid_2131#10890212#{a5dcbf10-6530-11d2-901f-00c04fb951ed}.
+[20288:30256:0607/140348.530:ERROR:device_event_log_impl.cc(196)] [14:03:48.198] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140350.413:ERROR:device_event_log_impl.cc(196)] [14:03:50.377] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140353.292:ERROR:device_event_log_impl.cc(196)] [14:03:53.278] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140353.956:ERROR:device_event_log_impl.cc(196)] [14:03:53.705] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140355.639:ERROR:device_event_log_impl.cc(196)] [14:03:55.416] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: No more data is available. (0x103)
+[20288:30256:0607/140355.970:ERROR:device_event_log_impl.cc(196)] [14:03:55.793] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140355.970:ERROR:usb_descriptors.cc(122)] Failed to read configuration descriptor.
+[20288:30256:0607/140355.970:ERROR:usb_descriptors.cc(105)] Failed to read all configuration descriptors. Expected 1, got 0.
+[20288:30256:0607/140355.970:ERROR:device_event_log_impl.cc(196)] [14:03:55.970] USB: usb_device_win.cc:95 Failed to read descriptors from \\?\usb#vid_345f&pid_2131#10890212#{a5dcbf10-6530-11d2-901f-00c04fb951ed}.
+[20288:30256:0607/140355.970:ERROR:usb_descriptors.cc(146)] Failed to read length for configuration 0.
+[20288:30256:0607/140355.971:ERROR:usb_descriptors.cc(105)] Failed to read all configuration descriptors. Expected 1, got 0.
+[20288:30256:0607/140355.971:ERROR:device_event_log_impl.cc(196)] [14:03:55.971] USB: usb_device_win.cc:95 Failed to read descriptors from \\?\usb#vid_345f&pid_2131#10890212#{a5dcbf10-6530-11d2-901f-00c04fb951ed}.
+[20288:30256:0607/140356.322:ERROR:device_event_log_impl.cc(196)] [14:03:56.270] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140357.651:ERROR:device_event_log_impl.cc(196)] [14:03:57.432] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140358.654:ERROR:device_event_log_impl.cc(196)] [14:03:58.589] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140359.986:ERROR:device_event_log_impl.cc(196)] [14:03:59.755] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140400.653:ERROR:device_event_log_impl.cc(196)] [14:04:00.603] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140404.383:ERROR:device_event_log_impl.cc(196)] [14:04:04.161] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140406.446:ERROR:usb_descriptors.cc(166)] Device descriptor parsing error.
+[20288:30256:0607/140406.446:ERROR:device_event_log_impl.cc(196)] [14:04:06.445] USB: usb_device_win.cc:95 Failed to read descriptors from \\?\usb#vid_345f&pid_2131#10890212#{a5dcbf10-6530-11d2-901f-00c04fb951ed}.
+[20288:30256:0607/140406.446:ERROR:device_event_log_impl.cc(196)] [14:04:06.383] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140408.756:ERROR:device_event_log_impl.cc(196)] [14:04:08.741] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140412.087:ERROR:device_event_log_impl.cc(196)] [14:04:12.029] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140417.085:ERROR:device_event_log_impl.cc(196)] [14:04:16.848] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140421.087:ERROR:device_event_log_impl.cc(196)] [14:04:20.843] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140421.754:ERROR:device_event_log_impl.cc(196)] [14:04:21.697] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140424.422:ERROR:device_event_log_impl.cc(196)] [14:04:24.329] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140427.421:ERROR:device_event_log_impl.cc(196)] [14:04:27.238] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140428.087:ERROR:device_event_log_impl.cc(196)] [14:04:27.982] USB: usb_service_win.cc:308 SetupDiEnumDeviceInterfaces: No more data is available. (0x103)
+[20288:30256:0607/140428.087:ERROR:usb_descriptors.cc(166)] Device descriptor parsing error.
+[20288:30256:0607/140428.087:ERROR:device_event_log_impl.cc(196)] [14:04:28.087] USB: usb_device_win.cc:95 Failed to read descriptors from \\?\usb#vid_345f&pid_2131#10890212#{a5dcbf10-6530-11d2-901f-00c04fb951ed}.
+[20288:30256:0607/140428.421:ERROR:device_event_log_impl.cc(196)] [14:04:28.365] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140429.813:ERROR:device_event_log_impl.cc(196)] [14:04:29.813] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140432.156:ERROR:device_event_log_impl.cc(196)] [14:04:32.120] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140434.146:ERROR:device_event_log_impl.cc(196)] [14:04:34.096] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140436.502:ERROR:device_event_log_impl.cc(196)] [14:04:36.502] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140440.164:ERROR:device_event_log_impl.cc(196)] [14:04:39.939] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140441.583:ERROR:usb_descriptors.cc(166)] Device descriptor parsing error.
+[20288:30256:0607/140441.583:ERROR:device_event_log_impl.cc(196)] [14:04:41.584] USB: usb_device_win.cc:95 Failed to read descriptors from \\?\usb#vid_345f&pid_2131#10890212#{a5dcbf10-6530-11d2-901f-00c04fb951ed}.
+[20288:30256:0607/140441.584:ERROR:device_event_log_impl.cc(196)] [14:04:41.569] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140443.559:ERROR:device_event_log_impl.cc(196)] [14:04:43.432] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140445.285:ERROR:device_event_log_impl.cc(196)] [14:04:45.285] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140449.666:ERROR:device_event_log_impl.cc(196)] [14:04:49.577] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140449.666:ERROR:usb_descriptors.cc(166)] Device descriptor parsing error.
+[20288:30256:0607/140449.666:ERROR:device_event_log_impl.cc(196)] [14:04:49.667] USB: usb_device_win.cc:95 Failed to read descriptors from \\?\usb#vid_345f&pid_2131#10890212#{a5dcbf10-6530-11d2-901f-00c04fb951ed}.
+[20288:30256:0607/140450.044:ERROR:device_event_log_impl.cc(196)] [14:04:50.027] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140451.351:ERROR:device_event_log_impl.cc(196)] [14:04:51.130] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140459.352:ERROR:device_event_log_impl.cc(196)] [14:04:59.158] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140501.021:ERROR:device_event_log_impl.cc(196)] [14:05:00.923] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140501.021:ERROR:usb_descriptors.cc(166)] Device descriptor parsing error.
+[20288:30256:0607/140501.021:ERROR:device_event_log_impl.cc(196)] [14:05:01.021] USB: usb_device_win.cc:95 Failed to read descriptors from \\?\usb#vid_345f&pid_2131#10890212#{a5dcbf10-6530-11d2-901f-00c04fb951ed}.
+[20288:30256:0607/140501.366:ERROR:device_event_log_impl.cc(196)] [14:05:01.318] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140502.055:ERROR:usb_descriptors.cc(122)] Failed to read configuration descriptor.
+[20288:30256:0607/140502.055:ERROR:usb_descriptors.cc(105)] Failed to read all configuration descriptors. Expected 1, got 0.
+[20288:30256:0607/140502.056:ERROR:device_event_log_impl.cc(196)] [14:05:02.056] USB: usb_device_win.cc:95 Failed to read descriptors from \\?\usb#vid_345f&pid_2131#10890212#{a5dcbf10-6530-11d2-901f-00c04fb951ed}.
+[20288:30256:0607/140502.056:ERROR:device_event_log_impl.cc(196)] [14:05:02.017] USB: usb_service_win.cc:105 SetupDiGetDeviceProperty({{A45C254E-DF1C-4EFD-8020-67D146A850E0}, 6}) failed: Element not found. (0x490)
+[20288:30256:0607/140515.917:WARNING:pref_notifier_impl.cc(41)] Pref observer for media_router.cast_allow_all_ips found at shutdown.
